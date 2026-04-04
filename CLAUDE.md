@@ -32,8 +32,8 @@ Ricardo has several years of programming experience, primarily in **SQL, C#, and
 
 ## Key technical facts
 
-- Bot needs `GuildVoiceStates` intent enabled or voice events won't fire
-- Bot needs `GuildMembers` privileged intent enabled to resolve @user mentions in slash commands (`/joincue set @user`, `/joincue remove @user`)
+- Bot needs `GuildVoiceStates` intent enabled in code or voice events won't fire (not a privileged intent — no portal toggle needed)
+- Bot needs `GuildMembers` privileged intent enabled in the Discord Developer Portal to resolve @user mentions in slash commands (`/joincue set @user`, `/joincue remove @user`)
 - Bot needs `Connect`, `Speak`, `Use Voice Activity` permissions
 - Audio must go through FFmpeg to convert to Opus format for Discord
 - `voiceStateUpdate` event: check `newState.channelId !== null && oldState.channelId !== newState.channelId` to detect any channel entry (fresh join OR channel switch), while ignoring mute/unmute/deafen

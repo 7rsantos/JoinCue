@@ -8,7 +8,7 @@ These are the messages the bot sends in response to commands. All messages are *
 |---|---|
 | Success (own sound) | `✅ Your join sound has been set to **filename.mp3**.` |
 | Success (admin setting for someone else) | `✅ Join sound set to **filename.mp3** for @Username.` |
-| File too large | `❌ That file is too large. Maximum size is 5MB.` |
+| File too large | `❌ That file is too large. Maximum size is 10MB.` |
 | Wrong file format | `❌ Unsupported format. Please upload an MP3, OGG, or WAV file.` |
 | File too long | `❌ That file is too long. Maximum duration is 20 seconds.` |
 
@@ -35,6 +35,8 @@ These are the messages the bot sends in response to commands. All messages are *
 |---|---|
 | Success | `✅ **#channel-name** will now trigger join sounds.` |
 | Already whitelisted | `ℹ️ **#channel-name** is already whitelisted.` |
+| Not a voice channel | `❌ That is not a voice channel. Please select a voice channel.` |
+| Bot lacks permissions | `❌ I don't have permission to join **#channel-name**. Make sure I have View Channel, Connect, and Speak permissions there first.` |
 
 ## `/joincue whitelist remove`
 

@@ -13,10 +13,10 @@ Go to: https://discord.com/developers/applications
 ### Create the bot
 1. Go to **Bot** → click **Add Bot**
 2. Under **Token** → click **Reset Token** → copy it → this is your `DISCORD_TOKEN` (only shown once)
-3. Under **Privileged Gateway Intents**, enable **both** of these:
+3. Under **Privileged Gateway Intents**, enable:
    - `Server Members Intent` — required to resolve @user mentions in slash commands
-   - `Voice State Intent` — required to detect when users join voice channels
-   - ⚠️ Without these, the bot silently fails to respond to voice joins and @user commands
+   - ⚠️ Without this, @user arguments in slash commands will silently fail
+   - (`GuildVoiceStates` is not a privileged intent — it is enabled in code, not here)
 
 ### Invite the bot to your server
 1. Go to **OAuth2 → URL Generator**

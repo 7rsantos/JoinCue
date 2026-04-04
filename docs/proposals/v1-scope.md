@@ -34,12 +34,13 @@ Build the simplest version of JoinCue that actually works and is useful.
 
 ### Sound file rules (v1)
 
-- Max file size: 5MB
+- Max file size: 10MB
 - Accepted formats: MP3, OGG, WAV
 - Max duration: 20 seconds
 - Validation happens at upload time — files that exceed the size/duration limit or are the wrong format are rejected immediately with a clear error message
 - Format is validated by reading the file's magic bytes using the `file-type` npm package — not by extension or MIME type, both of which can be spoofed by renaming a file
 - Duration is validated using the `music-metadata` npm package, which reads audio metadata from the file buffer. This is separate from `file-type` — format detection and duration reading require different tools
+
 
 ### Storage
 
@@ -62,7 +63,7 @@ Unit tests cover the logic that doesn't require a real Discord connection or net
 
 | Area | What we test |
 |---|---|
-| File validation | Correctly rejects files over 5MB, over 20 seconds, or wrong format |
+| File validation | Correctly rejects files over 10MB, over 20 seconds, or wrong format |
 | Queue logic | Respects the cap of 3, cooldown timer, first-come-first-served order |
 | Permission checks | Correctly identifies admin vs. non-admin users |
 

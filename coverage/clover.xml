@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1775262331774" clover="3.2.0">
+  <project timestamp="1775262331774" name="All files">
+    <metrics statements="63" coveredstatements="63" conditionals="34" coveredconditionals="34" methods="11" coveredmethods="11" elements="108" coveredelements="108" complexity="0" loc="63" ncloc="63" packages="2" files="3" classes="3"/>
+    <package name="lib">
+      <metrics statements="50" coveredstatements="50" conditionals="24" coveredconditionals="24" methods="10" coveredmethods="10"/>
+      <file name="audio.ts" path="C:\Users\ricar\git\JoinCue\src\lib\audio.ts">
+        <metrics statements="49" coveredstatements="49" conditionals="24" coveredconditionals="24" methods="9" coveredmethods="9"/>
+        <line num="14" count="1" type="stmt"/>
+        <line num="17" count="1" type="stmt"/>
+        <line num="65" count="1" type="stmt"/>
+        <line num="75" count="63" type="cond" truecount="2" falsecount="0"/>
+        <line num="76" count="22" type="stmt"/>
+        <line num="84" count="63" type="stmt"/>
+        <line num="94" count="8" type="stmt"/>
+        <line num="106" count="3" type="stmt"/>
+        <line num="107" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="108" count="2" type="stmt"/>
+        <line num="118" count="7" type="stmt"/>
+        <line num="131" count="12" type="stmt"/>
+        <line num="132" count="12" type="stmt"/>
+        <line num="133" count="12" type="cond" truecount="2" falsecount="0"/>
+        <line num="134" count="6" type="stmt"/>
+        <line num="149" count="3" type="stmt"/>
+        <line num="150" count="3" type="stmt"/>
+        <line num="151" count="3" type="cond" truecount="2" falsecount="0"/>
+        <line num="152" count="1" type="stmt"/>
+        <line num="172" count="16" type="stmt"/>
+        <line num="174" count="16" type="cond" truecount="2" falsecount="0"/>
+        <line num="176" count="7" type="cond" truecount="2" falsecount="0"/>
+        <line num="177" count="6" type="stmt"/>
+        <line num="178" count="6" type="stmt"/>
+        <line num="180" count="7" type="stmt"/>
+        <line num="181" count="7" type="stmt"/>
+        <line num="182" count="7" type="stmt"/>
+        <line num="183" count="7" type="stmt"/>
+        <line num="186" count="9" type="stmt"/>
+        <line num="187" count="9" type="stmt"/>
+        <line num="189" count="9" type="stmt"/>
+        <line num="191" count="9" type="cond" truecount="2" falsecount="0"/>
+        <line num="192" count="7" type="stmt"/>
+        <line num="200" count="8" type="cond" truecount="2" falsecount="0"/>
+        <line num="201" count="6" type="stmt"/>
+        <line num="202" count="6" type="stmt"/>
+        <line num="206" count="8" type="stmt"/>
+        <line num="207" count="8" type="stmt"/>
+        <line num="208" count="8" type="stmt"/>
+        <line num="212" count="8" type="stmt"/>
+        <line num="214" count="3" type="stmt"/>
+        <line num="218" count="9" type="stmt"/>
+        <line num="232" count="22" type="stmt"/>
+        <line num="249" count="14" type="stmt"/>
+        <line num="250" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="251" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="252" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="253" count="14" type="cond" truecount="2" falsecount="0"/>
+        <line num="254" count="5" type="stmt"/>
+      </file>
+      <file name="permissions.ts" path="C:\Users\ricar\git\JoinCue\src\lib\permissions.ts">
+        <metrics statements="1" coveredstatements="1" conditionals="0" coveredconditionals="0" methods="1" coveredmethods="1"/>
+        <line num="11" count="4" type="stmt"/>
+      </file>
+    </package>
+    <package name="validation">
+      <metrics statements="13" coveredstatements="13" conditionals="10" coveredconditionals="10" methods="1" coveredmethods="1"/>
+      <file name="soundFile.ts" path="C:\Users\ricar\git\JoinCue\src\validation\soundFile.ts">
+        <metrics statements="13" coveredstatements="13" conditionals="10" coveredconditionals="10" methods="1" coveredmethods="1"/>
+        <line num="4" count="1" type="stmt"/>
+        <line num="5" count="1" type="stmt"/>
+        <line num="6" count="1" type="stmt"/>
+        <line num="13" count="10" type="cond" truecount="2" falsecount="0"/>
+        <line num="14" count="1" type="stmt"/>
+        <line num="17" count="9" type="stmt"/>
+        <line num="18" count="9" type="cond" truecount="4" falsecount="0"/>
+        <line num="19" count="2" type="stmt"/>
+        <line num="22" count="7" type="stmt"/>
+        <line num="23" count="7" type="cond" truecount="2" falsecount="0"/>
+        <line num="24" count="10" type="cond" truecount="2" falsecount="0"/>
+        <line num="25" count="1" type="stmt"/>
+        <line num="28" count="6" type="stmt"/>
+      </file>
+    </package>
+  </project>
+</coverage>

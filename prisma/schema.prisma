@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model UserSound {
+  id        Int      @id @default(autoincrement())
+  userId    String
+  guildId   String
+  fileKey   String
+  fileName  String
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([userId, guildId])
+}
+
+model WhitelistedChannel {
+  id        Int      @id @default(autoincrement())
+  guildId   String
+  channelId String
+  createdAt DateTime @default(now())
+
+  @@unique([guildId, channelId])
+}
