@@ -27,9 +27,11 @@ vi.mock('@discordjs/voice', () => ({
   }),
   createAudioPlayer: vi.fn().mockReturnValue({
     play: mockPlay,
+    on: vi.fn(),
   }),
   createAudioResource: vi.fn(),
   AudioPlayerStatus: { Idle: 'idle' },
+  StreamType: { Arbitrary: 'arbitrary' },
   entersState: vi.fn().mockResolvedValue(undefined),
 }));
 

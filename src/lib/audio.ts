@@ -3,10 +3,12 @@ import {
   createAudioPlayer,
   createAudioResource,
   AudioPlayerStatus,
+  StreamType,
   entersState,
   VoiceConnection,
   AudioPlayer,
 } from '@discordjs/voice';
+import { Readable } from 'stream';
 import { Guild } from 'discord.js';
 import { getPublicUrl } from './r2';
 
@@ -200,11 +202,20 @@ async function processQueue(guildId: string, guild: Guild): Promise<void> {
     if (!state.player) {
       state.player = createAudioPlayer();
       state.connection.subscribe(state.player);
+      // Log player errors — without this listener they are silently swallowed
+      state.player.on('error', (error) => {
+        console.error(`[audio] Player error for guild ${guildId}:`, error);
+      });
     }
 
-    // Stream the sound from R2 through FFmpeg to Discord
+    // Fetch the audio file from R2 in Node.js and pass the stream to FFmpeg.
+    // Passing a URL string directly to createAudioResource makes FFmpeg fetch
+    // the URL itself, which fails in some hosted environments.
     const url = getPublicUrl(item.fileKey);
-    const resource = createAudioResource(url);
+    const response = await fetch(url);
+    if (!response.ok) throw new Error(`Failed to fetch audio from R2: ${response.status} ${response.statusText}`);
+    const buffer = Buffer.from(await response.arrayBuffer());
+    const resource = createAudioResource(Readable.from(buffer), { inputType: StreamType.Arbitrary });
     state.player.play(resource);
 
     // Wait until the player goes idle (sound finished). Timeout is set to 30 seconds,
