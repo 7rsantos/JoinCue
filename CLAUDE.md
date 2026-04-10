@@ -18,6 +18,7 @@ Ricardo has several years of programming experience, primarily in **SQL, C#, and
 - `docs/infrastructure/deploy-checklist.md` — One-time manual setup steps (Discord Portal, R2, Railway, command registration)
 - `docs/design/user-feedback-messages.md` — All bot response messages per command and situation
 - `docs/proposals/v1-scope.md` — What v1 should and should not include
+- `docs/lessons-learned.md` — Things that went wrong during development and how they were fixed
 
 ## Tech stack (decided)
 
@@ -38,6 +39,14 @@ Ricardo has several years of programming experience, primarily in **SQL, C#, and
 - Audio must go through FFmpeg to convert to Opus format for Discord
 - `voiceStateUpdate` event: check `newState.channelId !== null && oldState.channelId !== newState.channelId` to detect any channel entry (fresh join OR channel switch), while ignoring mute/unmute/deafen
 - Bot can only be in one voice channel per server at a time
+
+## Git commit convention
+
+All commits must use one of these prefixes:
+- `Feature:` — new functionality added
+- `Fix:` — bug or error corrected
+- `Chore:` — setup, config, dependencies, tooling, documentation
+- `Refactor:` — code restructured without changing behavior
 
 ## Development environment
 
